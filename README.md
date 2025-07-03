@@ -5,3 +5,5 @@
 go.sum grammar for [tree-sitter](https://github.com/tree-sitter/tree-sitter)
 
 Forked from https://github.com/tree-sitter-grammars/tree-sitter-go-sum by Amaan Qureshi, to update it to tree-sitter 0.25.
+
+[crates]: https://img.shields.io/crates/v/tree-sitter-gosum-orchard?logo=rust
