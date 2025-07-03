@@ -12,7 +12,7 @@
 // @ts-check
 
 module.exports = grammar({
-  name: 'gosum',
+  name: 'gosum_orchard',
 
   rules: {
     checksum_database: $ => repeat1($.checksum),

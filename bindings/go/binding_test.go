@@ -1,14 +1,14 @@
-package tree_sitter_gosum_test
+package tree_sitter_gosum_orchard_test
 
 import (
 	"testing"
 
 	tree_sitter "github.com/tree-sitter/go-tree-sitter"
-	tree_sitter_gosum "codeberg.org/grammar-orchard/tree-siter-gosum-orchard/bindings/go"
+	tree_sitter_gosum_orchard "codeberg.org/grammar-orchard/tree-siter-gosum-orchard/bindings/go"
 )
 
 func TestCanLoadGrammar(t *testing.T) {
-	language := tree_sitter.NewLanguage(tree_sitter_gosum.Language())
+	language := tree_sitter.NewLanguage(tree_sitter_gosum_orchard.Language())
 	if language == nil {
 		t.Errorf("Error loading go.sum grammar")
 	}
