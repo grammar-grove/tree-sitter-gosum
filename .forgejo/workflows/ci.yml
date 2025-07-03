@@ -39,7 +39,7 @@ jobs:
         run: tree-sitter test
       - name: Set up examples
         run: |-
-          mkdir examples/
+          mkdir -p examples/
           # TODO download a wide collection of go.sum files here?
       - name: Check that the examples parse
         uses: https://github.com/tree-sitter/parse-action@v3
