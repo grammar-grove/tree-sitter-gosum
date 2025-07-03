@@ -1,0 +1,90 @@
+================================================================================
+Sample file seen in the wild (shortened)
+================================================================================
+
+cloud.google.com/go/compute/metadata v0.6.0 h1:A6hENjEsCDtC1k8byVsgwvVcioamEHvZ4j01OwKxG9I=
+cloud.google.com/go/compute/metadata v0.6.0/go.mod h1:FjyFAW1MW0C203CEOMDTu3Dk1FlqW3Rga40jzHL4hfg=
+code.forgejo.org/f3/gof3/v3 v3.11.0 h1:f/xToKwqTgxG6PYxvewywjDQyCcyHEEJ6sZqUitFsAE=
+code.forgejo.org/f3/gof3/v3 v3.11.0/go.mod h1:4FaRUNSQGBiD1M0DuB0yNv+Z2wMtlOeckgygHSSq4KQ=
+code.forgejo.org/forgejo-contrib/go-libravatar v0.0.0-20191008002943-06d1c002b251 h1:HTZl3CBk3ABNYtFI6TPLvJgGKFIhKT5CBk0sbOtkDKU=
+code.forgejo.org/forgejo-contrib/go-libravatar v0.0.0-20191008002943-06d1c002b251/go.mod h1:PphB88CPbx601QrWPMZATeorACeVmQlyv3u+uUMbSaM=
+
+--------------------------------------------------------------------------------
+
+(checksum_database
+  (checksum
+    (module_path)
+    (version
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version))
+    (checksum_value
+      (hash_version)
+      (hash)))
+  (checksum
+    (module_path)
+    (version
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version))
+    (checksum_value
+      (hash_version)
+      (hash)))
+  (checksum
+    (module_path)
+    (version
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version))
+    (checksum_value
+      (hash_version)
+      (hash)))
+  (checksum
+    (module_path)
+    (version
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version))
+    (checksum_value
+      (hash_version)
+      (hash)))
+  (checksum
+    (module_path)
+    (version
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (number_with_decimal)
+      (hex_number))
+    (checksum_value
+      (hash_version)
+      (hash)))
+  (checksum
+    (module_path)
+    (version
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (number_with_decimal)
+      (hex_number))
+    (checksum_value
+      (hash_version)
+      (hash))))
