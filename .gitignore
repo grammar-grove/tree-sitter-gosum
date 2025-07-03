@@ -4,3 +4,8 @@ package-lock.json
 /examples/*/
 /node_modules
 /target
+
+# Tree-sitter generated files
+src/parser.c
+src/*.json
+src/tree_sitter/*
