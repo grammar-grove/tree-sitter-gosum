@@ -1,4 +1,6 @@
-# tree-sitter-go-sum
+# tree-sitter-gosum-orchard
+
+[![crates][crates]](https://crates.io/crates/tree-sitter-gosum-orchard)
 
 go.sum grammar for [tree-sitter](https://github.com/tree-sitter/tree-sitter)
 
