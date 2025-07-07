@@ -1,6 +1,6 @@
 {
   "name": "tree-sitter-go-sum",
-  "version": "1.0.0",
+  "version": "0.2.0",
   "description": "gosum grammar for tree-sitter",
   "main": "bindings/node",
   "keywords": [
