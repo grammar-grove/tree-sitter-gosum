@@ -21,7 +21,7 @@
 ] @number
 
 (checksum
-  "go.mod" @string)
+  (go_mod) @string)
 
 [
   ":"

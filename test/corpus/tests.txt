@@ -33,6 +33,7 @@ code.forgejo.org/forgejo-contrib/go-libravatar v0.0.0-20191008002943-06d1c002b25
       (module_version)
       (module_version)
       (module_version))
+    (go_mod)
     (checksum_value
       (hash_version)
       (hash)))
@@ -57,6 +58,7 @@ code.forgejo.org/forgejo-contrib/go-libravatar v0.0.0-20191008002943-06d1c002b25
       (module_version)
       (module_version)
       (module_version))
+    (go_mod)
     (checksum_value
       (hash_version)
       (hash)))
@@ -85,6 +87,7 @@ code.forgejo.org/forgejo-contrib/go-libravatar v0.0.0-20191008002943-06d1c002b25
       (module_version)
       (number_with_decimal)
       (hex_number))
+    (go_mod)
     (checksum_value
       (hash_version)
       (hash))))

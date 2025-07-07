@@ -18,10 +18,13 @@ module.exports = grammar({
     checksum_database: $ => repeat1($.checksum),
 
     checksum: $ => seq(
-      $.module_path,
-      seq($.version, optional(seq('/', 'go.mod'))),
-      $.checksum_value,
+      field('path', $.module_path),
+      field('version', $.version),
+      optional(seq('/', field('go_mod', $.go_mod))),
+      field('checksum', $.checksum_value),
     ),
+
+    go_mod: $ => 'go.mod',
 
     module_path: _ => /[a-zA-Z0-9\-_\./]+/,
     version: $ => seq(
