@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.13)
 
 project(tree-sitter-gosum
-        VERSION "0.3.0"
+        VERSION "0.3.1"
         DESCRIPTION "Parser for go.sum lock files"
         HOMEPAGE_URL "https://codeberg.org/grammar-orchard/tree-siter-gosum-orchard"
         LANGUAGES C)
