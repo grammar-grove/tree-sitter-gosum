@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	tree_sitter "github.com/tree-sitter/go-tree-sitter"
-	tree_sitter_gosum_orchard "codeberg.org/grammar-orchard/tree-siter-gosum-orchard/bindings/go"
+	tree_sitter_gosum_orchard "codeberg.org/grammar-orchard/tree-sitter-gosum-orchard/bindings/go"
 )
 
 func TestCanLoadGrammar(t *testing.T) {
