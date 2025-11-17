@@ -4,7 +4,7 @@ endif
 
 LANGUAGE_NAME := tree-sitter-gosum
 HOMEPAGE_URL := https://codeberg.org/grammar-orchard/tree-sitter-gosum-orchard
-VERSION := 0.3.1
+VERSION := 0.3.2
 
 # repository
 SRC_DIR := src
