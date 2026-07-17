@@ -25,7 +25,8 @@
       }
     ],
     "links": {
-      "repository": "https://codeberg.org/grammar-orchard/tree-sitter-gosum-orchard"
+      "repository": "https://codeberg.org/grammar-orchard/tree-sitter-gosum-orchard",
+      "upstream": "https://github.com/tree-sitter-grammars/tree-sitter-go-sum"
     }
   },
   "bindings": {
