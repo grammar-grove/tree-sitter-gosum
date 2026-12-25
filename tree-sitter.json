@@ -2,21 +2,20 @@
   "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
   "grammars": [
     {
-      "name": "gosum_orchard",
-      "camelcase": "GoSumOrchard",
+      "name": "gosum",
+      "camelcase": "Gosum",
       "title": "go.sum",
       "scope": "source.gosum",
-      "file-types": [
-        "go.sum"
-      ],
-      "injection-regex": "^gosum_orchard$",
-      "class-name": "TreeSitterGosumOrchard"
+      "highlights": "queries/highlights.scm",
+      "file-types": ["go.sum"],
+      "injection-regex": "^gosum$",
+      "path": "."
     }
   ],
   "metadata": {
-    "version": "0.3.4",
+    "version": "0.1.0",
     "license": "MIT",
-    "description": "Parser for go.sum lock files",
+    "description": "go.sum grammar for tree-sitter",
     "authors": [
       {
         "name": "Amaan Qureshi",
@@ -25,18 +24,7 @@
       }
     ],
     "links": {
-      "repository": "https://codeberg.org/grammar-orchard/tree-sitter-gosum-orchard",
-      "upstream": "https://github.com/tree-sitter-grammars/tree-sitter-go-sum",
-      "github_mirror": "https://github.com/grammar-orchard/tree-sitter-gosum-orchard"
+      "repository": "https://github.com/grammar-grove/tree-sitter-gosum"
     }
-  },
-  "bindings": {
-    "c": true,
-    "go": true,
-    "node": true,
-    "python": true,
-    "rust": true,
-    "swift": true,
-    "zig": false
   }
 }

@@ -91,3 +91,85 @@ code.forgejo.org/forgejo-contrib/go-libravatar v0.0.0-20191008002943-06d1c002b25
     (checksum_value
       (hash_version)
       (hash))))
+
+================================================================================
+Tagged pre-releases of any spelling
+================================================================================
+
+github.com/hashicorp/hcl v1.0.1-vault-7 h1:ag5OxFVy3QYTFTJODRzTKVZ6xvdfLLCA1cy/Y6xGI0I=
+example.com/a v1.0.0-preview.2/go.mod h1:ag5OxFVy3QYTFTJODRzTKVZ6xvdfLLCA1cy/Y6xGI0I=
+example.com/a v1.4.0-rc.1.0.20200221234624-67d41d38c208 h1:ag5OxFVy3QYTFTJODRzTKVZ6xvdfLLCA1cy/Y6xGI0I=
+
+--------------------------------------------------------------------------------
+
+(checksum_database
+  (checksum
+    (module_path)
+    (version
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (pre_release_identifier))
+    (checksum_value
+      (hash_version)
+      (hash)))
+  (checksum
+    (module_path)
+    (version
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (pre_release_identifier))
+    (go_mod)
+    (checksum_value
+      (hash_version)
+      (hash)))
+  (checksum
+    (module_path)
+    (version
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (pre_release_identifier))
+    (checksum_value
+      (hash_version)
+      (hash))))
+
+================================================================================
+Module path with a tilde
+================================================================================
+
+git.example.com/~user/mod v1.0.0 h1:ag5OxFVy3QYTFTJODRzTKVZ6xvdfLLCA1cy/Y6xGI0I=
+
+--------------------------------------------------------------------------------
+
+(checksum_database
+  (checksum
+    (module_path)
+    (version
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version))
+    (checksum_value
+      (hash_version)
+      (hash))))
+
+================================================================================
+Empty file
+================================================================================
+
+--------------------------------------------------------------------------------
+
+(checksum_database)

@@ -12,61 +12,56 @@
 // @ts-check
 
 export default grammar({
-  name: 'gosum_orchard',
+  name: "gosum",
 
   rules: {
-    checksum_database: $ => repeat1($.checksum),
+    checksum_database: ($) => repeat($.checksum),
 
-    checksum: $ => seq(
-      field('path', $.module_path),
-      field('version', $.version),
-      optional(seq('/', field('go_mod', $.go_mod))),
-      field('checksum', $.checksum_value),
-    ),
+    checksum: ($) =>
+      seq(
+        field("path", $.module_path),
+        field("version", $.version),
+        optional(seq("/", field("go_mod", $.go_mod))),
+        field("checksum", $.checksum_value),
+      ),
 
-    go_mod: $ => 'go.mod',
+    go_mod: ($) => "go.mod",
 
-    module_path: _ => /[a-zA-Z0-9\-_\./]+/,
-    version: $ => seq(
-      alias(seq(
-        'v',
-        field('major', $.number),
-        '.',
-        field('minor', $.number),
-        '.',
-        field('patch', $.number)), $.module_version),
-      optional(seq(
-        '-',
-        field(
-          'pre_release',
-          choice(
-            $.number_with_decimal, // YYYYMMDDHHMMSS
-            seq(
-              choice('alpha', 'beta', 'dev', 'pre', 'rc'),
-              optional('.'),
-              $.number,
-              optional(seq('.', $.number_with_decimal)),
+    module_path: (_) => /[a-zA-Z0-9\-_\.\/~+]+/,
+    version: ($) =>
+      seq(
+        alias(
+          seq("v", field("major", $.number), ".", field("minor", $.number), ".", field("patch", $.number)),
+          $.module_version,
+        ),
+        optional(
+          seq(
+            "-",
+            field(
+              "pre_release",
+              choice(
+                // A pseudo-version of an untagged commit: YYYYMMDDHHMMSS-hash.
+                seq($.number_with_decimal, optional(seq("-", field("build", $.hex_number)))),
+                // A tagged pre-release, and pseudo-versions based on one.
+                $.pre_release_identifier,
+              ),
             ),
           ),
         ),
-        optional(seq('-', field('build', $.hex_number))),
-      )),
-      optional('+incompatible'),
-    ),
+        optional("+incompatible"),
+      ),
 
-    checksum_value: $ => seq(
-      $.hash_version,
-      ':',
-      $.hash,
-    ),
+    checksum_value: ($) => seq($.hash_version, ":", $.hash),
 
     // currently only h1 is supported
-    hash_version: _ => 'h1',
+    hash_version: (_) => "h1",
 
-    hash: _ => /[a-zA-Z0-9+/]+={0,2}/,
+    hash: (_) => /[a-zA-Z0-9+/]+={0,2}/,
 
-    number: _ => /\d+/,
-    number_with_decimal: _ => /[\d\.]+/,
-    hex_number: _ => /[0-9a-fA-F]+/,
+    pre_release_identifier: (_) => /[0-9]*[A-Za-z][0-9A-Za-z-]*(\.[0-9A-Za-z-]+)*/,
+
+    number: (_) => /\d+/,
+    number_with_decimal: (_) => /[\d\.]+/,
+    hex_number: (_) => /[0-9a-fA-F]+/,
   },
 });
