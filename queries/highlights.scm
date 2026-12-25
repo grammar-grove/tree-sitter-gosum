@@ -11,7 +11,6 @@
 (hash) @symbol
 
 [
- (number)
  (number_with_decimal)
  (hex_number)
 ] @number
@@ -21,7 +20,6 @@
 
 [
   ":"
-  "."
   "-"
   "/"
 ] @punctuation.delimiter
