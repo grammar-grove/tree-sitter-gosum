@@ -173,3 +173,41 @@ Empty file
 --------------------------------------------------------------------------------
 
 (checksum_database)
+
+================================================================================
+Pseudo-version with a suffix and a numeric-led pre-release
+================================================================================
+
+buf.build/gen/go/a/b v1.36.6-20250425153114-8976f5be98c1.1/go.mod h1:ag5OxFVy3QYTFTJODRzTKVZ6xvdfLLCA1cy/Y6xGI0I=
+example.com/a v1.0.0-0.x h1:ag5OxFVy3QYTFTJODRzTKVZ6xvdfLLCA1cy/Y6xGI0I=
+
+--------------------------------------------------------------------------------
+
+(checksum_database
+  (checksum
+    (module_path)
+    (version
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (pre_release_identifier))
+    (go_mod)
+    (checksum_value
+      (hash_version)
+      (hash)))
+  (checksum
+    (module_path)
+    (version
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (module_version)
+      (pre_release_identifier))
+    (checksum_value
+      (hash_version)
+      (hash))))

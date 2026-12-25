@@ -58,7 +58,16 @@ export default grammar({
 
     hash: (_) => /[a-zA-Z0-9+/]+={0,2}/,
 
-    pre_release_identifier: (_) => /[0-9]*[A-Za-z][0-9A-Za-z-]*(\.[0-9A-Za-z-]+)*/,
+    // Dot-separated identifiers. A bare `timestamp-hash` is left to the pseudo-version rule above: a
+    // numeric start needs a later letter-led identifier or a dot after the hyphen. ~keep
+    pre_release_identifier: (_) =>
+      token(
+        choice(
+          /[0-9]*[A-Za-z][0-9A-Za-z-]*(\.[0-9A-Za-z-]+)*/,
+          /[0-9]+(\.[0-9]+)*\.[0-9]*[A-Za-z][0-9A-Za-z-]*(\.[0-9A-Za-z-]+)*/,
+          /[0-9]+(\.[0-9]+)*-[0-9A-Za-z-]*(\.[0-9A-Za-z-]+)+/,
+        ),
+      ),
 
     number: (_) => /\d+/,
     number_with_decimal: (_) => /[\d\.]+/,

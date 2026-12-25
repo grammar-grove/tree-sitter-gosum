@@ -224,8 +224,24 @@
       "value": "[a-zA-Z0-9+/]+={0,2}"
     },
     "pre_release_identifier": {
-      "type": "PATTERN",
-      "value": "[0-9]*[A-Za-z][0-9A-Za-z-]*(\\.[0-9A-Za-z-]+)*"
+      "type": "TOKEN",
+      "content": {
+        "type": "CHOICE",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "[0-9]*[A-Za-z][0-9A-Za-z-]*(\\.[0-9A-Za-z-]+)*"
+          },
+          {
+            "type": "PATTERN",
+            "value": "[0-9]+(\\.[0-9]+)*\\.[0-9]*[A-Za-z][0-9A-Za-z-]*(\\.[0-9A-Za-z-]+)*"
+          },
+          {
+            "type": "PATTERN",
+            "value": "[0-9]+(\\.[0-9]+)*-[0-9A-Za-z-]*(\\.[0-9A-Za-z-]+)+"
+          }
+        ]
+      }
     },
     "number": {
       "type": "PATTERN",
